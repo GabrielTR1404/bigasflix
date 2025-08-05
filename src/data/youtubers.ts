@@ -1,158 +1,75 @@
-// Mock data for Brazilian YouTubers' recent videos
-// In a real application, this would come from YouTube API
-
-export const alanzokVideos = [
+// Real YouTube videos with correct links and thumbnails
+export const realVideos = [
   {
-    title: "REAGINDO aos MELHORES MEMES de 2024! (Muito Engraçado)",
+    title: "MEU CAVALO QUEBROU! - MELHORES CLIPES",
     channel: "Alanzoka",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "18:45",
-    views: "2.1M",
-    uploadTime: "2 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "JOGANDO o NOVO JOGO QUE ESTÁ BOMBANDO!",
-    channel: "Alanzoka",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "35:20",
+    thumbnail: "https://i.ytimg.com/vi/Pk97DIc1yNo/hqdefault.jpg",
+    duration: "15:23",
     views: "1.8M",
-    uploadTime: "4 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    uploadTime: "3 semanas atrás",
+    videoUrl: "https://www.youtube.com/watch?v=Pk97DIc1yNo"
   },
   {
-    title: "STREAM HIGHLIGHTS: OS MOMENTOS MAIS ENGRAÇADOS DA SEMANA",
-    channel: "Alanzoka",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "22:15",
-    views: "3.2M",
-    uploadTime: "1 semana atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "EXPLORANDO o MAPA SECRETO! (INCRÍVEL)",
-    channel: "Alanzoka",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "28:30",
-    views: "1.5M",
-    uploadTime: "1 semana atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "CHAT DECIDES: Deixei o Chat Escolher Tudo!",
-    channel: "Alanzoka",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "42:10",
-    views: "2.7M",
-    uploadTime: "2 semanas atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  }
-];
-
-export const gamersVideos = [
-  {
-    title: "CELLBIT: INVESTIGANDO o MISTÉRIO MAIS BIZARRO DO MINECRAFT",
-    channel: "Cellbit",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "45:22",
-    views: "1.9M",
-    uploadTime: "1 dia atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "GAULES: A PARTIDA MAIS INSANA DE CS2 QUE JÁ VI!",
-    channel: "Gaules",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "32:15",
-    views: "2.5M",
-    uploadTime: "3 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "LOUD CORINGA: O BUILD MAIS ROUBADO DO LOL!",
-    channel: "LOUD Coringa",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "25:40",
+    title: "COMO SOBREVIVER NO JARDIM DE INFÂNCIA! - KINDERGARTEN",
+    channel: "Alanzoka", 
+    thumbnail: "https://i.ytimg.com/vi/XK1euqJxxBg/hqdefault.jpg",
+    duration: "32:45",
     views: "1.3M",
-    uploadTime: "5 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    uploadTime: "1 mês atrás",
+    videoUrl: "https://www.youtube.com/watch?v=XK1euqJxxBg"
   },
   {
-    title: "NOBRU: JOGANDO FREE FIRE COM OS OLHOS VENDADOS?!",
-    channel: "Nobru",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "19:55",
-    views: "3.1M",
+    title: "OS PIORES INTRUSOS DO MUNDO!",
+    channel: "Alanzoka",
+    thumbnail: "https://i.ytimg.com/vi/cjVkOQu6x7w/hqdefault.jpg", 
+    duration: "28:12",
+    views: "1.7M",
+    uploadTime: "2 meses atrás",
+    videoUrl: "https://www.youtube.com/watch?v=cjVkOQu6x7w"
+  },
+  {
+    title: "alanzoka jogando J-Jump Arena com os amigos",
+    channel: "Alanzoka",
+    thumbnail: "https://i.ytimg.com/vi/skJefQClmjw/hqdefault.jpg",
+    duration: "45:30",
+    views: "950K", 
     uploadTime: "1 semana atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  }
-];
-
-export const commentaryVideos = [
-  {
-    title: "METEORO: Por Que Este Filme É GENIAL (Análise Completa)",
-    channel: "Meteoro Brasil",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "28:45",
-    views: "890K",
-    uploadTime: "2 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    videoUrl: "https://www.youtube.com/watch?v=skJefQClmjw"
   },
   {
-    title: "PORTA DOS FUNDOS: O MELHOR ESQUETE DE 2024?",
-    channel: "Porta dos Fundos",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "12:30",
-    views: "1.2M",
-    uploadTime: "4 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "TOP 10 CELLBIT VIDEOS",
+    channel: "Cellbit",
+    thumbnail: "https://i.ytimg.com/vi/00kcmcIm3Vk/hqdefault.jpg",
+    duration: "12:45",
+    views: "1.4M",
+    uploadTime: "6 meses atrás", 
+    videoUrl: "https://www.youtube.com/watch?v=00kcmcIm3Vk"
   },
   {
-    title: "IGOR 3K: REAGINDO aos PIORES FILMES DO BRASIL",
-    channel: "Igor 3K",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "36:20",
-    views: "750K",
-    uploadTime: "1 semana atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "MINECRAFT 2016",
+    channel: "Cellbit",
+    thumbnail: "https://i.ytimg.com/vi/JV_9ec-DXV8/hqdefault.jpg",
+    duration: "18:22",
+    views: "6.2M",
+    uploadTime: "8 anos atrás",
+    videoUrl: "https://www.youtube.com/watch?v=JV_9ec-DXV8"
   },
   {
-    title: "PIRULLA: A CIÊNCIA por Trás dos SUPER-HERÓIS",
-    channel: "Pirulla",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "22:15",
-    views: "650K",
-    uploadTime: "1 semana atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  }
-];
-
-export const trendingVideos = [
-  {
-    title: "FELIPE NETO: O EVENTO Mais ÉPICO do Minecraft Brasil!",
-    channel: "Felipe Neto",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "52:30",
-    views: "4.2M",
-    uploadTime: "1 dia atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "um video 200% honesto",
+    channel: "Cellbit", 
+    thumbnail: "https://i.ytimg.com/vi/WJUC-oLs7-Q/hqdefault.jpg",
+    duration: "8:33",
+    views: "1.4M",
+    uploadTime: "3 anos atrás",
+    videoUrl: "https://www.youtube.com/watch?v=WJUC-oLs7-Q"
   },
   {
-    title: "LUCCAS NETO: DESAFIO IMPOSSÍVEL com SLIME GIGANTE!",
-    channel: "Luccas Neto",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "15:45",
-    views: "3.8M",
-    uploadTime: "2 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-  },
-  {
-    title: "WHINDERSSON: Stand-Up INÉDITO que Vai Te Fazer CHORAR de Rir",
-    channel: "whinderssonnunes",
-    thumbnail: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-    duration: "38:20",
-    views: "5.1M",
-    uploadTime: "3 dias atrás",
-    videoUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+    title: "DAVID BEATS GOLAITH, MOUZ BEAT VITALITY!! - IEM Cologne",
+    channel: "LIONHEARTZ",
+    thumbnail: "https://i.ytimg.com/vi/6SRwcYu6fKE/hqdefault.jpg",
+    duration: "25:15",
+    views: "45K",
+    uploadTime: "2 semanas atrás",
+    videoUrl: "https://www.youtube.com/watch?v=6SRwcYu6fKE"
   }
 ];
